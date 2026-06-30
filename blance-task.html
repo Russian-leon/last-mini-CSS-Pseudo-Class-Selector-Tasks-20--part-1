@@ -1,0 +1,101 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>balnce-tasks</title>
+    <style>
+      button:disabled {
+        background-color: cornflowerblue;
+        color: aqua;
+      }
+      h4 {
+        color: white;
+        margin-top: 2px;
+      }
+
+      .first :first-child {
+        color: orange;
+      }
+      .scend :last-child {
+        color: aqua;
+      }
+      tr:nth-child(even){
+            background-color: rgb(202, 136, 13);
+      }
+      .odd-row:nth-child(odd){
+        background-color: rgb(183, 224, 0);
+      }
+      p:nth-child(3){
+        background-color: blue;
+      }
+      .only-para:only-child{
+        color: blueviolet;
+      }
+     
+    </style>
+  </head>
+  <body>
+    <!--  :disabled a button-task-10th-->
+    <h4>this is disabled button so you can not use it</h4>
+    <button disabled>this Button is disabled</button>
+    <!-- when i design the disabled ,i must mention the disabled key -->
+
+    <!-- from now start the strucral -->
+    <!-- the-task-is- First list item-with-fist-child-11th -->
+
+    <ol class="first">
+      <li>the-fisrt-item</li>
+      <li>the-2nd-item</li>
+    </ol>
+
+    <!-- the-task-is- Last list item :last-child-->
+    <ul class="scend">
+      <li>the-first-item</li>
+      <li>the-2nd-item</li>
+      <li>the-3rd-item</li>
+    </ul>
+
+    <!-- the-task-Even rows :nth-child(even) -->
+        <h1>the-first-row</h1>
+    <table>
+      <tr>
+        <td>Row 1</td>
+      </tr>
+      <tr>
+        <td>Row 2</td>
+      </tr>
+      <tr>
+        <td>Row 3</td>
+      </tr>
+      <tr>
+        <td>Row 4</td>
+      </tr>
+    </table>
+
+
+    <!-- the 14-task-row-with-odd-nth-child(odd) -->
+     <h3>the-2nd-row</h3>
+     <table>
+        <tr class="odd-row"><td>Row 1</td></tr>
+        <tr><td>Row 2 </td></tr>
+        <tr><td>Row 3 </td></tr>
+        
+     </table>
+
+     <!-- the-task-15-Third paragraph :nth-child(3)-->
+
+      <div>
+        <p>Para 1 </p>
+        <p>Para 2 </p>
+        <p>Para 3</p>
+      </div>
+
+      
+       
+
+
+
+    
+  </body>
+</html>
